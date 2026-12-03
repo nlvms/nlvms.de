@@ -14,9 +14,7 @@ geflogen...
 <br/>Alles in Allem ein wirklich gelungener Tag, den wir hiermit mit ein paar
 Eindrücken Revue passieren lassen möchten.
 
-<div class="w-full">
-<iframe width="100%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/qkUoBrvFajE?si=egHTaiCsh-q2cru7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
+[Seagull Decathlon 3,1m 80cc ||| FPV](https://www.youtube.com/watch?v=qkUoBrvFajE)
 
 {% image "src/assets/images/IMG_20240525-WA0007.jpg", "" %}
 {% image "src/assets/images/IMG_20240525-WA0010.jpg", "" %}
